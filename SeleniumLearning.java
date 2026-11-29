@@ -316,6 +316,8 @@ actions.keyDown(Keys.CONTROL).sendKeys("A").keyUp(Keys.CONTROL).perform();
 actions.sendKeys(Keys.ENTER);
 actions.doubleClick(element).perform();
 actions.contextClick(element).perform();
+actions.scrollByAmount(0, 500).perform();		
+		
 
 //Page class sample with Page factory
 public class HRM_LoginPage {

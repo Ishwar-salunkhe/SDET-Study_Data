@@ -236,6 +236,7 @@ User story?
 What Accepatance criteria? 
 Challenges in Agile? 
 Agile Ceremonies? 
+How to Provide User story estimation? -> Using approach-> 1.Planning Poker, 2.Three Point Estimation
 
 
 //Playwright- JS

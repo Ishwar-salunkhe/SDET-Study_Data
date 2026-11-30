@@ -286,6 +286,18 @@ WebElement dropEle =driver.findElement(By.xpath("//div[@id='draggable']"));
 Actions act= new Actions(driver);
 act.dragAndDrop(dragElement,dropEle).build().perform();
 
+//Relative Locators in selenium 4
+WebElement password = driver.findElement(By.id("password"));
+WebElement username = driver.findElement(
+    RelativeLocator.with(By.tagName("input")).above(password)
+);
+//others are as below
+//below();  toLeftOf();  toRightOf();  near();
+		
+		
+
+		
+
 //To Select All Checkboxex
 List<WebElement> checkboxes =driver.findElements(By.xpath("//input[contains(@value,'day') and @type='checkbox']"));
 for(WebElement checkbox:checkboxes)

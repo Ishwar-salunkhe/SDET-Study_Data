@@ -29,3 +29,12 @@ I would test valid and invalid PINs, sufficient and insufficient balances, withd
 13. How would you test a login page in a banking application?
 I would test valid and invalid credentials, account lockout, session timeout, MFA/OTP validation, password masking, and security against unauthorized access.
 
+
+=========  HRMS Domain =============
+Modules
+-Leave
+-Payroll
+
+
+
+

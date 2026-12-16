@@ -32,8 +32,23 @@ I would test valid and invalid credentials, account lockout, session timeout, MF
 
 =========  HRMS Domain =============
 Modules
+-My Profile
+  -Documentes upload, Personla Info, Work info, REports to, Total Days in Org, Emp ID etc
+-Dashboard
+  -Quick access to all modules such as Leave, Time, Attendance, Timesheet, Leave Balance, Leave balance
 -Leave
+ -Apply Leave, Leave balance
+ -Admin/HR Role-> Able to Approvve/Decline request
+ - Add and configure leave type, Leave Rules, etc
 -Payroll
+ -Payslip, Form16, Salary staructure, Bank Accounts details for Employee Role
+ -HR Role-> Setup Empployer account details, Salary Roster, Salary paygroup, Salary Componenet, Finanace related,
+-Attendance
+ - FRom employee Role-> Able to raise Attendance correction request
+ -As admin Role/Manager role-> Able to approve Request,  
+-Payroll
+-Asset/My Equipements
+-
 
 
 

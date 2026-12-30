@@ -43,6 +43,8 @@ Modules
 -Payroll
  -Payslip, Form16, Salary staructure, Bank Accounts details for Employee Role
  -HR Role-> Setup Empployer account details, Salary Roster, Salary paygroup, Salary Componenet, Finanace related,
+ -From Admin user, we can add/open the Tax declaration window for specific employee then from Employee login, User will select the Tax regime and submit it-> Other approver will review the declaration and Approve it.
+ -From Admin Role - Admin can prepare the Paygroup, Add the salary component, Publish the salary, Prepare the salary Roaster-> Confirm the salary Roaster from other approver
 -Attendance
  - FRom employee Role-> Able to raise Attendance correction request
  -As admin Role/Manager role-> Able to approve Request,  
